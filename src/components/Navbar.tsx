@@ -15,7 +15,7 @@ export function Navbar() {
             alt="Logo"
             className="w-10 h-10 rounded-2xl object-cover"
           />
-          <span className="text-xl font-semibold text-gray-900 tracking-tight">野蛮女友训练器</span>
+          <span className="text-xl font-semibold tracking-tight text-red-600">野蛮女友训练器</span>
         </Link>
         <div className="hidden md:flex items-center gap-8">
           <Link href="/#features" className="text-gray-600 hover:text-gray-900 transition-colors text-sm">功能特点</Link>
